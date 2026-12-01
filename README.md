@@ -1,1 +1,0 @@
-# CW2-visit-nepal-2027
